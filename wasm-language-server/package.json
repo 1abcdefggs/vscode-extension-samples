@@ -42,9 +42,9 @@
 		"@types/node": "^22",
 		"esbuild": "^0.25.0",
 		"eslint": "^9.13.0",
-		"serve": "^14.2.3",
+		"serve": "^14.2.8",
 		"typescript": "^5.9.2",
-		"typescript-eslint": "^8.39.0"
+		"typescript-eslint": "^8.74.0"
 	},
 	"scripts": {
 		"postinstall": "cd client && npm install && cd ..",
